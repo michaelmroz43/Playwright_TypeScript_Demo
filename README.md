@@ -1,11 +1,10 @@
-# Playwright + TypeScript Demo (Sauce Demo)
-
+# Playwright + TypeScript Demo
 End-to-end UI tests using **Playwright** and **TypeScript** against the public [Sauce Demo](https://www.saucedemo.com/) store.  
 Covers login, add-to-cart, cart verification, and full checkout with price math — implemented with a clean **Page Object Model (POM)**.
 
 ---
 
-## ✨ Features
+## Features
 - **Page Objects:** `LoginPage`, `ProductPage`, `ProductCard`, `AppHeader`, `CartPage`, `Checkout*`
 - **Deterministic selectors:** role-based queries + scoped locators
 - **Secure creds:** load from `.env` (no hard-coded passwords)
@@ -15,7 +14,7 @@ Covers login, add-to-cart, cart verification, and full checkout with price math 
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1) Install dependencies
 ```bash
@@ -27,7 +26,7 @@ npx playwright install
 ```
 
 ### 2) Configure credentials
-Create a **.env** file in the project root (do NOT commit this file):
+Create a **.env** file in the project root (usually do NOT commit this file):
 ```ini
 STANDARD_USERNAME=standard_user
 LOCKED_OUT_USER_USERNAME=locked_out_user
@@ -55,7 +54,7 @@ npx playwright show-report
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 ```
 .
 ├─ tests/
@@ -76,7 +75,7 @@ npx playwright show-report
 
 ---
 
-## 🧩 Page Object Usage
+## Page Object Usage
 
 ### Login
 ```ts
@@ -112,7 +111,7 @@ expect(total).toBeCloseTo(itemTotal + tax, 2);
 
 ---
 
-## ⚙️ VS Code Debugging
+## VS Code Debugging
 
 Create **.vscode/launch.json**:
 ```json
@@ -146,7 +145,7 @@ Create **.vscode/launch.json**:
 
 ---
 
-## 🤖 GitHub Actions (CI)
+## GitHub Actions (CI)
 
 `.github/workflows/playwright.yml`
 ```yaml
@@ -185,7 +184,7 @@ jobs:
 
 ---
 
-## 📝 npm Scripts (optional)
+## npm Scripts (optional)
 Add to **package.json**:
 ```json
 {
@@ -199,7 +198,7 @@ Add to **package.json**:
 
 ---
 
-## 🐞 Troubleshooting
+## Troubleshooting
 
 **“npm is not recognized” (Windows)**  
 Install Node LTS (`winget install OpenJS.NodeJS.LTS`). Restart VS Code. Verify with `node -v`, `npm -v`.
@@ -233,6 +232,3 @@ Add **.gitattributes** to normalize line endings:
 Then run `git add --renormalize .` once.
 
 ---
-
-## 📄 License
-MIT (or your preferred license).
