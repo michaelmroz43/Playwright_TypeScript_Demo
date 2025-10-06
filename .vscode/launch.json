@@ -1,0 +1,14 @@
+// {
+//   "type": "node",
+//   "request": "launch",
+//   "name": "Debug Playwright Tests",
+//   "program": "${workspaceFolder}/node_modules/@playwright/test/cli.js",
+//   "args": ["test", "tests/error_user.spec.ts", "--headed"],
+//   "cwd": "${workspaceFolder}",
+//   "env": {
+//     "PWDEBUG": "1"
+//   },
+//   "configurations": [
+
+//   ]
+// }
